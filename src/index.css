@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@300;400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fbfaf6;
+  --color-cream-dark: #f3f1e9;
+  --color-sage: #7c8b6f;
+  --color-sage-light: #a9b89c;
+  --color-sage-dark: #566249;
+  --color-terracotta: #c1653b;
+  --color-terracotta-light: #e0a07e;
+  --color-charcoal: #2b2b28;
+  --color-charcoal-light: #55534c;
+  --color-gold: #c8a765;
+
+  --font-display: "Fraunces", serif;
+  --font-body: "Manrope", sans-serif;
+
+  --shadow-soft: 0 8px 30px -8px rgba(43, 43, 40, 0.12);
+  --shadow-softer: 0 4px 16px -4px rgba(43, 43, 40, 0.08);
+  --shadow-lift: 0 20px 45px -12px rgba(43, 43, 40, 0.22);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, .font-display { font-family: var(--font-display); }
+::selection { background: var(--color-sage-light); color: white; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--color-cream); }
+::-webkit-scrollbar-thumb { background: var(--color-sage-light); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-sage); }
+
+.section-container { max-width: 1280px; margin-inline: auto; padding-inline: 1.5rem; }
+@media (min-width: 768px) { .section-container { padding-inline: 2.5rem; } }
+
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  background-color: var(--color-sage-dark); color: white; padding: 0.9rem 2rem;
+  border-radius: 999px; font-weight: 600; letter-spacing: 0.02em;
+  transition: all 0.35s ease; box-shadow: var(--shadow-softer);
+}
+.btn-primary:hover { background-color: var(--color-charcoal); transform: translateY(-2px); box-shadow: var(--shadow-lift); }
+
+.btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  background-color: transparent; color: var(--color-charcoal); border: 1.5px solid var(--color-charcoal);
+  padding: 0.9rem 2rem; border-radius: 999px; font-weight: 600; letter-spacing: 0.02em;
+  transition: all 0.35s ease;
+}
+.btn-secondary:hover { background-color: var(--color-charcoal); color: white; transform: translateY(-2px); }
+
+.eyebrow {
+  font-family: var(--font-body); text-transform: uppercase; letter-spacing: 0.25em;
+  font-size: 0.75rem; font-weight: 700; color: var(--color-terracotta);
+}
