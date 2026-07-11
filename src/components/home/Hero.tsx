@@ -21,17 +21,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal/70 via-charcoal/30 to-charcoal/10" />
       </motion.div>
 
-      {/* Floating decorative elements */}
-      <motion.div
-        animate={{ y: [0, -18, 0] }}
-        transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-        className="hidden md:block absolute top-32 right-16 w-24 h-24 rounded-full bg-terracotta/30 blur-xl"
-      />
-      <motion.div
-        animate={{ y: [0, 20, 0] }}
-        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-        className="hidden md:block absolute bottom-40 left-16 w-32 h-32 rounded-full bg-sage-light/30 blur-2xl"
-      />
+
 
       <motion.div style={{ opacity }} className="relative z-10 h-full flex items-center">
         <div className="section-container">
@@ -70,7 +60,7 @@ export default function Hero() {
             </Link>
             <Link
               to="/reservation"
-              className="inline-flex items-center gap-2 bg-white/95 text-charcoal px-8 py-[0.9rem] rounded-full font-semibold hover:bg-white transition-all hover:-translate-y-0.5 shadow-lift"
+              className="inline-flex items-center gap-2 bg-white text-charcoal px-8 py-[0.9rem] rounded-full font-semibold hover:bg-white transition-all hover:-translate-y-0.5 shadow-lift"
             >
               Réserver une table
             </Link>
@@ -84,7 +74,6 @@ export default function Hero() {
         transition={{ delay: 1, duration: 1 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/80"
       >
-        <span className="text-xs uppercase tracking-[0.3em]">Défiler</span>
         <motion.div
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 1.6, repeat: Infinity }}

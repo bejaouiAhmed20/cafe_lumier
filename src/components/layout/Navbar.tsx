@@ -23,15 +23,8 @@ const navLinks = [
 ];
 
 export default function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [menuDropdown, setMenuDropdown] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   useEffect(() => {
     setMobileOpen(false);
@@ -39,9 +32,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${
-        scrolled ? "bg-cream/90 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(43,43,40,0.1)]" : "bg-transparent"
-      }`}
+      className="fixed top-0 inset-x-0 z-50 bg-white shadow-[0_4px_20px_-4px_rgba(43,43,40,0.1)]"
     >
       <div className="section-container flex items-center justify-between h-20">
         <Link to="/" className="flex items-center gap-2 group">
@@ -140,7 +131,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="lg:hidden bg-cream border-t border-cream-dark overflow-hidden"
+            className="lg:hidden bg-white border-t border-cream-dark overflow-hidden"
           >
             <nav className="flex flex-col p-6 gap-1">
               {navLinks.map((link) => (
